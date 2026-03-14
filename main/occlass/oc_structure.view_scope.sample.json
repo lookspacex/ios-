@@ -1,0 +1,47 @@
+{
+  "VC": {
+    "classname": "ViewScopeHostViewController",
+    "fields": [
+      {
+        "name": "profileCard",
+        "type": "view_ref",
+        "class": "ProfileCardView",
+        "scope": "property",
+        "expose": true
+      }
+    ],
+    "view": [
+      {
+        "classname": "ProfileCardView",
+        "fields": [
+          {
+            "name": "avatarImageView",
+            "type": "UIImageView",
+            "scope": "property",
+            "expose": true
+          },
+          {
+            "name": "nameLabel",
+            "type": "UILabel",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "actionArea",
+            "type": "UIView",
+            "scope": "property",
+            "expose": false,
+            "children": [
+              {
+                "name": "followButton",
+                "type": "UIButton",
+                "scope": "local"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "model": []
+  }
+}

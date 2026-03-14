@@ -1,0 +1,19 @@
+{
+  "out": "/Users/wjf/Documents/ios脚本混淆/code/oc_structure.json",
+  "word_file": "word1k.txt",
+  "views": 2,
+  "models": 2,
+  "min_fields": 3,
+  "max_fields": 5,
+  "max_depth": 2,
+  "max_children": 2,
+  "vc_min_fields": 4,
+  "vc_max_fields": 7,
+  "vc_uikit_ratio": 0.7,
+  "vc_min_view_refs": 1,
+  "vc_max_view_refs": 2,
+  "view_uikit_ratio": 0.7,
+  "view_children_probability": 0.5,
+  "view_children_max": 3,
+  "seed": 101
+}

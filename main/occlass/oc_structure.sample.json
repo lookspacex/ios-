@@ -1,0 +1,175 @@
+{
+  "VC": {
+    "classname": "DriveoffBringoverViewController",
+    "view": [
+      {
+        "classname": "LookrightKeepoverView",
+        "fields": [
+          {
+            "name": "findlong",
+            "type": "int"
+          },
+          {
+            "name": "workclear",
+            "type": "int"
+          },
+          {
+            "name": "setslow",
+            "type": "string"
+          }
+        ]
+      },
+      {
+        "classname": "CallaheadComefastView",
+        "fields": [
+          {
+            "name": "holdthrough",
+            "type": "data"
+          },
+          {
+            "name": "bringslow",
+            "type": "data"
+          },
+          {
+            "name": "givenear",
+            "type": "url"
+          }
+        ]
+      }
+    ],
+    "model": [
+      {
+        "classname": "WorkclearSetonModel",
+        "fields": [
+          {
+            "name": "shuton",
+            "type": "date"
+          },
+          {
+            "name": "lookwrong",
+            "type": "string"
+          },
+          {
+            "name": "flythrough",
+            "type": "dict"
+          }
+        ],
+        "children": [
+          {
+            "classname": "LookwrongFlyoffModel",
+            "fields": [
+              {
+                "name": "paywrong",
+                "type": "int"
+              },
+              {
+                "name": "comeearly",
+                "type": "dict"
+              },
+              {
+                "name": "comeoff",
+                "type": "array"
+              }
+            ],
+            "children": [
+              {
+                "classname": "LookaheadCallupModel",
+                "fields": [
+                  {
+                    "name": "watchoff",
+                    "type": "int"
+                  },
+                  {
+                    "name": "readsoon",
+                    "type": "int"
+                  },
+                  {
+                    "name": "workout",
+                    "type": "bool"
+                  },
+                  {
+                    "name": "putout",
+                    "type": "date"
+                  },
+                  {
+                    "name": "givearound",
+                    "type": "int"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "classname": "CarryaroundHoldmoreModel",
+        "fields": [
+          {
+            "name": "closelate",
+            "type": "double"
+          },
+          {
+            "name": "comethrough",
+            "type": "dict"
+          },
+          {
+            "name": "lookwrong",
+            "type": "number"
+          },
+          {
+            "name": "puttogether",
+            "type": "float"
+          }
+        ],
+        "children": [
+          {
+            "classname": "PutdeepGoearlyModel",
+            "fields": [
+              {
+                "name": "checkthrough",
+                "type": "date"
+              },
+              {
+                "name": "followout",
+                "type": "data"
+              },
+              {
+                "name": "keepover",
+                "type": "float"
+              },
+              {
+                "name": "standmore",
+                "type": "dict"
+              }
+            ],
+            "children": [
+              {
+                "classname": "WriteagainGowrongModel",
+                "fields": [
+                  {
+                    "name": "carryslow",
+                    "type": "double"
+                  },
+                  {
+                    "name": "callback",
+                    "type": "array"
+                  },
+                  {
+                    "name": "runfast",
+                    "type": "bool"
+                  },
+                  {
+                    "name": "checklong",
+                    "type": "double"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

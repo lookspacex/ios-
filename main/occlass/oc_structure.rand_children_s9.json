@@ -1,0 +1,144 @@
+{
+  "VC": {
+    "classname": "StandoffReadlessViewController",
+    "fields": [
+      {
+        "name": "setsoonflyover",
+        "type": "view_ref",
+        "class": "SetsoonFlyoverView",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "lookdeepfindlate",
+        "type": "view_ref",
+        "class": "LookdeepFindlateView",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "setapart",
+        "type": "UITextField",
+        "scope": "local",
+        "expose": false
+      },
+      {
+        "name": "findless",
+        "type": "UITextField",
+        "scope": "property",
+        "expose": false
+      }
+    ],
+    "view": [
+      {
+        "classname": "LookdeepFindlateView",
+        "fields": [
+          {
+            "name": "breaklate",
+            "type": "UITextField",
+            "scope": "local",
+            "expose": false
+          },
+          {
+            "name": "closelong",
+            "type": "UITextView",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "followmore",
+            "type": "number",
+            "scope": "local",
+            "expose": false
+          },
+          {
+            "name": "setsoonflyover",
+            "type": "view_ref",
+            "class": "SetsoonFlyoverView",
+            "scope": "property",
+            "expose": false
+          }
+        ]
+      },
+      {
+        "classname": "SetsoonFlyoverView",
+        "fields": [
+          {
+            "name": "keepdeep",
+            "type": "UIButton",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "checkearly",
+            "type": "dict",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "makethrough",
+            "type": "UIButton",
+            "scope": "property",
+            "expose": true
+          },
+          {
+            "name": "lookdeepfindlate",
+            "type": "view_ref",
+            "class": "LookdeepFindlateView",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "pickearly",
+            "type": "UIView",
+            "scope": "property",
+            "expose": false
+          }
+        ]
+      }
+    ],
+    "model": [
+      {
+        "classname": "BreakdeepFalldownModel",
+        "fields": [
+          {
+            "name": "givesoon",
+            "type": "array"
+          },
+          {
+            "name": "breakmore",
+            "type": "int"
+          },
+          {
+            "name": "findapart",
+            "type": "data"
+          }
+        ],
+        "children": [
+          {
+            "classname": "TurnbackCloserightModel",
+            "fields": [
+              {
+                "name": "watchout",
+                "type": "double"
+              },
+              {
+                "name": "setout",
+                "type": "int"
+              },
+              {
+                "name": "runback",
+                "type": "double"
+              },
+              {
+                "name": "comefast",
+                "type": "date"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

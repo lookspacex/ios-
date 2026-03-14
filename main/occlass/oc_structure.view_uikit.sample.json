@@ -1,0 +1,40 @@
+{
+  "VC": {
+    "classname": "DemoUIKitViewController",
+    "fields": [
+      {
+        "name": "mainView",
+        "type": "view_ref",
+        "class": "DemoUIKitContainerView"
+      }
+    ],
+    "view": [
+      {
+        "classname": "DemoUIKitContainerView",
+        "fields": [
+          {
+            "name": "titleLabel",
+            "type": "UILabel"
+          },
+          {
+            "name": "submitButton",
+            "type": "UIButton"
+          },
+          {
+            "name": "iconImageView",
+            "type": "UIImageView"
+          },
+          {
+            "name": "count",
+            "type": "int"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "model": []
+  }
+}

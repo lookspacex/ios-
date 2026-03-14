@@ -1,0 +1,42 @@
+{
+  "VC": {
+    "classname": "ScopeDemoViewController",
+    "fields": [
+      {
+        "name": "containerView",
+        "type": "view_ref",
+        "class": "DemoHeaderView",
+        "scope": "property",
+        "expose": true,
+        "children": [
+          {
+            "name": "titleLabel",
+            "type": "UILabel",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "badgeLabel",
+            "type": "UILabel",
+            "scope": "local",
+            "setup": [
+              "$name.text = @\"NEW\";"
+            ]
+          }
+        ]
+      }
+    ],
+    "view": [
+      {
+        "classname": "DemoHeaderView",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "model": []
+  }
+}

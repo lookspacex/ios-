@@ -1,0 +1,187 @@
+{
+  "string": {
+    "objc_type": "NSString *",
+    "memory": "copy"
+  },
+  "number": {
+    "objc_type": "NSNumber *",
+    "memory": "strong"
+  },
+  "int": {
+    "objc_type": "NSInteger",
+    "memory": "assign"
+  },
+  "uint": {
+    "objc_type": "NSUInteger",
+    "memory": "assign"
+  },
+  "float": {
+    "objc_type": "CGFloat",
+    "memory": "assign"
+  },
+  "double": {
+    "objc_type": "double",
+    "memory": "assign"
+  },
+  "bool": {
+    "objc_type": "BOOL",
+    "memory": "assign"
+  },
+  "array": {
+    "objc_type": "NSArray *",
+    "memory": "copy"
+  },
+  "dict": {
+    "objc_type": "NSDictionary *",
+    "memory": "copy"
+  },
+  "data": {
+    "objc_type": "NSData *",
+    "memory": "copy"
+  },
+  "date": {
+    "objc_type": "NSDate *",
+    "memory": "strong"
+  },
+  "url": {
+    "objc_type": "NSURL *",
+    "memory": "strong"
+  },
+  "UILabel": {
+    "objc_type": "UILabel *",
+    "memory": "strong",
+    "pick": "weighted_random",
+    "variants": [
+      {
+        "id": "plain",
+        "weight": 50,
+        "init": "[[UILabel alloc] init]",
+        "setup": [
+          "$name.numberOfLines = 1;"
+        ]
+      },
+      {
+        "id": "headline",
+        "weight": 30,
+        "init": "[[UILabel alloc] init]",
+        "setup": [
+          "$name.font = [UIFont boldSystemFontOfSize:18];",
+          "$name.textColor = [UIColor darkTextColor];"
+        ]
+      },
+      {
+        "id": "tag",
+        "weight": 20,
+        "init": "[[UILabel alloc] init]",
+        "setup": [
+          "$name.textAlignment = NSTextAlignmentCenter;",
+          "$name.layer.cornerRadius = 8;",
+          "$name.clipsToBounds = YES;"
+        ]
+      }
+    ]
+  },
+  "UIButton": {
+    "objc_type": "UIButton *",
+    "memory": "strong",
+    "pick": "weighted_random",
+    "variants": [
+      {
+        "id": "system",
+        "weight": 70,
+        "init": "[UIButton buttonWithType:UIButtonTypeSystem]",
+        "setup": [
+          "[$name setTitle:@\"Action\" forState:UIControlStateNormal];"
+        ]
+      },
+      {
+        "id": "filled",
+        "weight": 30,
+        "init": "[UIButton buttonWithType:UIButtonTypeSystem]",
+        "setup": [
+          "$name.backgroundColor = [UIColor colorWithRed:0.13 green:0.44 blue:0.95 alpha:1.0];",
+          "[$name setTitleColor:[UIColor whiteColor] forState:UIControlStateNormal];",
+          "$name.layer.cornerRadius = 10;"
+        ]
+      }
+    ]
+  },
+  "UIImageView": {
+    "objc_type": "UIImageView *",
+    "memory": "strong",
+    "pick": "weighted_random",
+    "variants": [
+      {
+        "id": "plain",
+        "weight": 60,
+        "init": "[[UIImageView alloc] init]",
+        "setup": [
+          "$name.contentMode = UIViewContentModeScaleAspectFill;",
+          "$name.clipsToBounds = YES;"
+        ]
+      },
+      {
+        "id": "fit",
+        "weight": 40,
+        "init": "[[UIImageView alloc] init]",
+        "setup": [
+          "$name.contentMode = UIViewContentModeScaleAspectFit;"
+        ]
+      }
+    ]
+  },
+  "UIView": {
+    "objc_type": "UIView *",
+    "memory": "strong",
+    "init": "[[UIView alloc] init]",
+    "setup": []
+  },
+  "UITextField": {
+    "objc_type": "UITextField *",
+    "memory": "strong",
+    "pick": "weighted_random",
+    "variants": [
+      {
+        "id": "plain",
+        "weight": 70,
+        "init": "[[UITextField alloc] init]",
+        "setup": [
+          "$name.borderStyle = UITextBorderStyleRoundedRect;"
+        ]
+      },
+      {
+        "id": "underline",
+        "weight": 30,
+        "init": "[[UITextField alloc] init]",
+        "setup": [
+          "$name.borderStyle = UITextBorderStyleNone;",
+          "$name.layer.borderColor = [UIColor lightGrayColor].CGColor;",
+          "$name.layer.borderWidth = 1.0;"
+        ]
+      }
+    ]
+  },
+  "UITextView": {
+    "objc_type": "UITextView *",
+    "memory": "strong",
+    "init": "[[UITextView alloc] init]",
+    "setup": [
+      "$name.textContainerInset = UIEdgeInsetsMake(8, 8, 8, 8);",
+      "$name.layer.cornerRadius = 8;",
+      "$name.layer.borderWidth = 1.0;",
+      "$name.layer.borderColor = [UIColor lightGrayColor].CGColor;"
+    ]
+  },
+  "UITableView": {
+    "objc_type": "UITableView *",
+    "memory": "strong",
+    "init": "[[UITableView alloc] initWithFrame:CGRectZero style:UITableViewStylePlain]",
+    "setup": []
+  },
+  "UICollectionView": {
+    "objc_type": "UICollectionView *",
+    "memory": "strong",
+    "init": "[[UICollectionView alloc] initWithFrame:CGRectZero collectionViewLayout:[[UICollectionViewFlowLayout alloc] init]]",
+    "setup": []
+  }
+}

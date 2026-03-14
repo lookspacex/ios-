@@ -1,0 +1,156 @@
+{
+  "updated_at": "2026-03-14T09:23:24.671442Z",
+  "out_dir": "main/occlass/Model",
+  "models": [
+    {
+      "class_name": "DemoDateFixModel",
+      "header": "main/occlass/Model/DemoDateFixModel.h",
+      "implementation": "main/occlass/Model/DemoDateFixModel.m",
+      "json_to_property": {
+        "createdAt": "createdAt"
+      },
+      "fields": [
+        {
+          "property": "createdAt",
+          "objc_type": "NSDate *",
+          "json_key": "createdAt"
+        }
+      ]
+    },
+    {
+      "class_name": "DemoModel",
+      "header": "main/occlass/Model/DemoModel.h",
+      "implementation": "main/occlass/Model/DemoModel.m",
+      "json_to_property": {
+        "name": "name",
+        "nick": "nick",
+        "total": "total",
+        "uid": "uid",
+        "createdAt": "createdAt",
+        "homepage": "homepage",
+        "payload": "payload",
+        "tags": "tags",
+        "extra": "extra"
+      },
+      "fields": [
+        {
+          "property": "name",
+          "objc_type": "NSString *",
+          "json_key": "name"
+        },
+        {
+          "property": "nick",
+          "objc_type": "NSMutableString *",
+          "json_key": "nick"
+        },
+        {
+          "property": "total",
+          "objc_type": "NSNumber *",
+          "json_key": "total"
+        },
+        {
+          "property": "uid",
+          "objc_type": "NSUInteger",
+          "json_key": "uid"
+        },
+        {
+          "property": "createdAt",
+          "objc_type": "NSDate *",
+          "json_key": "createdAt"
+        },
+        {
+          "property": "homepage",
+          "objc_type": "NSURL *",
+          "json_key": "homepage"
+        },
+        {
+          "property": "payload",
+          "objc_type": "NSData *",
+          "json_key": "payload"
+        },
+        {
+          "property": "tags",
+          "objc_type": "NSSet *",
+          "json_key": "tags"
+        },
+        {
+          "property": "extra",
+          "objc_type": "NSMutableDictionary *",
+          "json_key": "extra"
+        }
+      ]
+    },
+    {
+      "class_name": "FallawayoffModel",
+      "header": "main/occlass/Model/FallawayoffModel.h",
+      "implementation": "main/occlass/Model/FallawayoffModel.m",
+      "json_to_property": {
+        "backoutturn": "backoutturn",
+        "mediaputget": "mediaputget",
+        "findcarryaway": "findcarryaway",
+        "readydownwake": "readydownwake"
+      },
+      "fields": [
+        {
+          "property": "backoutturn",
+          "objc_type": "double",
+          "json_key": "backoutturn"
+        },
+        {
+          "property": "mediaputget",
+          "objc_type": "NSString *",
+          "json_key": "mediaputget"
+        },
+        {
+          "property": "findcarryaway",
+          "objc_type": "NSString *",
+          "json_key": "findcarryaway"
+        },
+        {
+          "property": "readydownwake",
+          "objc_type": "double",
+          "json_key": "readydownwake"
+        }
+      ]
+    },
+    {
+      "class_name": "HoldputfindModel",
+      "header": "main/occlass/Model/HoldputfindModel.h",
+      "implementation": "main/occlass/Model/HoldputfindModel.m",
+      "json_to_property": {
+        "makeputcome": "makeputcome",
+        "awayaparttake": "awayaparttake",
+        "putonmake": "putonmake",
+        "lookholdinto": "lookholdinto",
+        "awayintobring": "awayintobring"
+      },
+      "fields": [
+        {
+          "property": "makeputcome",
+          "objc_type": "NSArray *",
+          "json_key": "makeputcome"
+        },
+        {
+          "property": "awayaparttake",
+          "objc_type": "NSString *",
+          "json_key": "awayaparttake"
+        },
+        {
+          "property": "putonmake",
+          "objc_type": "NSString *",
+          "json_key": "putonmake"
+        },
+        {
+          "property": "lookholdinto",
+          "objc_type": "BOOL",
+          "json_key": "lookholdinto"
+        },
+        {
+          "property": "awayintobring",
+          "objc_type": "BOOL",
+          "json_key": "awayintobring"
+        }
+      ]
+    }
+  ]
+}

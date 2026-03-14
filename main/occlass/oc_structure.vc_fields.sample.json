@@ -1,0 +1,43 @@
+{
+  "VC": {
+    "classname": "DemoFieldsViewController",
+    "fields": [
+      {
+        "name": "titleLabel",
+        "type": "UILabel"
+      },
+      {
+        "name": "headerView",
+        "type": "view_ref",
+        "class": "DemoHeaderView"
+      },
+      {
+        "name": "count",
+        "type": "int"
+      }
+    ],
+    "view": [
+      {
+        "classname": "DemoHeaderView",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ],
+    "model": [
+      {
+        "classname": "DemoFieldsModel",
+        "fields": [
+          {
+            "name": "identifier",
+            "type": "string"
+          }
+        ],
+        "children": []
+      }
+    ]
+  }
+}

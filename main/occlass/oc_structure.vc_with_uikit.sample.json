@@ -1,0 +1,40 @@
+{
+  "VC": {
+    "classname": "ViewScopeHostViewController",
+    "fields": [
+      {
+        "name": "titleLabel",
+        "type": "UILabel",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "searchField",
+        "type": "UITextField",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "profileCard",
+        "type": "view_ref",
+        "class": "ProfileCardView",
+        "scope": "property",
+        "expose": true
+      }
+    ],
+    "view": [
+      {
+        "classname": "ProfileCardView",
+        "fields": [
+          {
+            "name": "avatarImageView",
+            "type": "UIImageView",
+            "scope": "property",
+            "expose": true
+          }
+        ]
+      }
+    ],
+    "model": []
+  }
+}

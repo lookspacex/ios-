@@ -1,0 +1,166 @@
+{
+  "VC": {
+    "classname": "FindbackWritesoonViewController",
+    "fields": [
+      {
+        "name": "checkearlyleadin",
+        "type": "view_ref",
+        "class": "CheckearlyLeadinView",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "comewrongopenout",
+        "type": "view_ref",
+        "class": "ComewrongOpenoutView",
+        "scope": "property",
+        "expose": true
+      },
+      {
+        "name": "falldeep",
+        "type": "data",
+        "scope": "property",
+        "expose": false
+      },
+      {
+        "name": "setslow",
+        "type": "UIView",
+        "scope": "property",
+        "expose": true
+      }
+    ],
+    "view": [
+      {
+        "classname": "CheckearlyLeadinView",
+        "fields": [
+          {
+            "name": "tellslow",
+            "type": "number",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "comein",
+            "type": "UITextField",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "breakaway",
+            "type": "UIImageView",
+            "scope": "property",
+            "expose": true
+          },
+          {
+            "name": "comewrongopenout",
+            "type": "view_ref",
+            "class": "ComewrongOpenoutView",
+            "scope": "property",
+            "expose": false
+          }
+        ]
+      },
+      {
+        "classname": "ComewrongOpenoutView",
+        "fields": [
+          {
+            "name": "bringlong",
+            "type": "UITextView",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "goright",
+            "type": "string",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "tellsoon",
+            "type": "UIImageView",
+            "scope": "property",
+            "expose": true
+          },
+          {
+            "name": "checkearlyleadin",
+            "type": "view_ref",
+            "class": "CheckearlyLeadinView",
+            "scope": "property",
+            "expose": false
+          },
+          {
+            "name": "workwrong",
+            "type": "UIView",
+            "scope": "property",
+            "expose": false
+          }
+        ]
+      }
+    ],
+    "model": [
+      {
+        "classname": "TurnapartTurnlessModel",
+        "fields": [
+          {
+            "name": "callfar",
+            "type": "number"
+          },
+          {
+            "name": "keepnear",
+            "type": "dict"
+          },
+          {
+            "name": "setdown",
+            "type": "url"
+          },
+          {
+            "name": "followslow",
+            "type": "array"
+          }
+        ],
+        "children": [
+          {
+            "classname": "ClosetogetherShowupModel",
+            "fields": [
+              {
+                "name": "followback",
+                "type": "data"
+              },
+              {
+                "name": "ridesoon",
+                "type": "array"
+              },
+              {
+                "name": "tellin",
+                "type": "string"
+              }
+            ],
+            "children": []
+          },
+          {
+            "classname": "TakeaheadCallwrongModel",
+            "fields": [
+              {
+                "name": "ridethrough",
+                "type": "url"
+              },
+              {
+                "name": "followoff",
+                "type": "float"
+              },
+              {
+                "name": "turndown",
+                "type": "double"
+              },
+              {
+                "name": "breaksoon",
+                "type": "double"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
